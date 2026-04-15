@@ -1,0 +1,18 @@
+# Log files
+*.log
+
+# Runtime tracking files
+.last_run
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Claude Code
+.claude/
